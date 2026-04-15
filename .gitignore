@@ -1,0 +1,12 @@
+logs/
+tensorboard_log/
+rl/checkpoints/
+rl/search_cache/
+__pycache__/
+logs/
+tools/web_server/tool_servers/cache/
+*.db
+evaluation/outputs/
+# evaluation/data/
+
+# rl/rl_datasets/

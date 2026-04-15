@@ -1,0 +1,10 @@
+{
+  "final_5w4_still": {
+    "file_name": "../../data/toolstar_sft.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+        "messages": "conversations",
+        "system": "system"
+    }
+  }
+}
